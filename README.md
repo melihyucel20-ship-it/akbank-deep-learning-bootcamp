@@ -117,6 +117,6 @@ Email: [melihyucel20@gmail.com]
 LinkedIn: [(https://www.linkedin.com/in/melih-yücel-971874181/)]
 
 🔗 Kaggle Notebook
-Notebook Link: [(https://www.kaggle.com/code/melihycel/notebooka1b56ab185)]
+Notebook Link: [https://www.kaggle.com/code/melihycel/akbank-deeplearning-bootcamp]
 
 Bu proje Akbank Derin Öğrenme Bootcamp kapsamında eğitim amaçlı geliştirilmiştir.
